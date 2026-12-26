@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="PiggyPhone.JJ-STAR 官方发布页面">
+  <title>PiggyPhone.JJ-STAR</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #2f2740;
+      --muted: #71677f;
+      --pink: #f28cad;
+      --pink-dark: #df7299;
+      --cream: #fffaf8;
+      --card: rgba(255, 255, 255, 0.92);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+        "Microsoft YaHei", sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 12% 18%, rgba(255, 199, 212, 0.62), transparent 28rem),
+        radial-gradient(circle at 88% 82%, rgba(201, 190, 255, 0.52), transparent 30rem),
+        linear-gradient(135deg, #fff8f5, #f8f5ff);
+    }
+
+    main {
+      width: min(720px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 64px 0;
+    }
+
+    .card {
+      padding: 42px;
+      border: 1px solid rgba(255, 255, 255, 0.85);
+      border-radius: 28px;
+      background: var(--card);
+      box-shadow: 0 24px 70px rgba(84, 65, 112, 0.13);
+      backdrop-filter: blur(12px);
+    }
+
+    .badge {
+      display: inline-block;
+      margin-bottom: 14px;
+      padding: 7px 12px;
+      border-radius: 999px;
+      color: var(--pink-dark);
+      background: #fff0f5;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(38px, 9vw, 64px);
+      line-height: 1;
+      letter-spacing: -0.05em;
+    }
+
+    .subtitle {
+      max-width: 560px;
+      margin: 18px 0 30px;
+      color: var(--muted);
+      font-size: 17px;
+      line-height: 1.8;
+    }
+
+    .actions {
+      display: grid;
+      gap: 12px;
+    }
+
+    .button {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 58px;
+      padding: 0 20px;
+      border: 1px solid #eee6ef;
+      border-radius: 16px;
+      color: var(--ink);
+      background: #fff;
+      text-decoration: none;
+      font-weight: 700;
+      transition: transform 160ms ease, border-color 160ms ease, box-shadow 160ms ease;
+    }
+
+    .button.primary {
+      color: #fff;
+      border-color: transparent;
+      background: linear-gradient(135deg, var(--pink), #df8fb4);
+      box-shadow: 0 12px 24px rgba(223, 114, 153, 0.22);
+    }
+
+    .button:hover {
+      transform: translateY(-2px);
+      border-color: #e8b3c6;
+      box-shadow: 0 10px 22px rgba(84, 65, 112, 0.10);
+    }
+
+    .arrow {
+      font-size: 20px;
+      opacity: 0.78;
+    }
+
+    .notice {
+      margin: 24px 0 0;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.7;
+    }
+
+    @media (max-width: 560px) {
+      main { padding: 24px 0; }
+      .card { padding: 28px 20px; border-radius: 22px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="card" aria-labelledby="page-title">
+      <span class="badge">官方发布页面</span>
+      <h1 id="page-title">PiggyPhone</h1>
+      <p class="subtitle">
+        猪猪机使用须知与免责声明：本项目仅供个人学习、研究及娱乐使用，
+        请遵守分享规则，不二传、不倒卖、不公开敏感信息。
+      </p>
+
+      <div class="actions">
+        <a class="button primary" href="app-release.apk">
+          <span>下载 Android 安装包</span>
+          <span class="arrow" aria-hidden="true">↓</span>
+        </a>
+        <a class="button" href="%E7%8C%AA%E7%8C%AA%E6%9C%BA_v5_6_%E5%A4%9A%E4%BA%BA%E7%BA%BF%E4%B8%8B%E5%8F%91%E5%9B%BE%E7%AB%AF%E8%8F%9C.html">
+          <span>在线打开 v5.6</span>
+          <span class="arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="button" href="MiChat_with_pet__50___11_fixed__57_.html">
+          <span>在线打开其他版本页面</span>
+          <span class="arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
+
+      <p class="notice">
+        本项目永久免费，禁止二传、倒卖及未经授权转载。下载、安装或使用即表示已阅读并同意项目免责声明。
+        <a href="https://github.com/lyh091125/PiggyPhone.JJ-STAR">查看项目说明</a>
+      </p>
+    </section>
+  </main>
+</body>
+</html>
